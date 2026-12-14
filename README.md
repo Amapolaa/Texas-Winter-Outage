@@ -1,4 +1,4 @@
-# Homework 4: Identifying the impacts of extreme weathers
+# Homework 4: Texas Winter Outage
 
 * **Author:** Amapola Garcia
 * **Date:** November 15,2026
